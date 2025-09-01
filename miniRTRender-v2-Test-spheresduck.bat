@@ -1,0 +1,1 @@
+miniRTRender-v2.exe SceneConfig-v2-spheresduck.xml
